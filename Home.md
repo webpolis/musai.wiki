@@ -1,6 +1,6 @@
 # VAE Embeddings
 
-I am now experimenting with a Variational Autoencoder (VAE) to generate the embeddings as a replacement for RWKV's own embeddings. This VAE model is capable of generating a embeddings matrix which is extracted and reconstructed from the compressed latent space, for a given input sequence. The train has gone great, with the loss smoothly converging to a good minimum:
+I am currently experimenting with a Variational Autoencoder (VAE) to generate embeddings as a replacement for RWKV's own embeddings. This VAE model can generate an embeddings matrix that is extracted and reconstructed from the compressed latent space for a given input sequence. The training has gone smoothly, with the loss converging to a good minimum:
 
 ![loss](https://github.com/webpolis/musai/assets/1072797/a1bd1078-3cad-490f-b11a-c55939961faa)
 
