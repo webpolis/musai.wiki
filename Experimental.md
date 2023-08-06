@@ -6,4 +6,4 @@ I am currently experimenting with a Variational Autoencoder (VAE) to generate em
 
 Replacing the embeddings portion of the [RWKV model](https://github.com/BlinkDL/RWKV-LM/blob/main/RWKV-v4neo/src/model.py#L536) with this pre-trained version will help to generate more meaningful sequences, reflecting the "soul" of a given dataset more reliably by capturing essential components. It also provides a way to direct the resulting sequences in various directions, depending on the characteristics of the pre-trained embeddings that we inject into the target model.
 
-A sample training script is available at [this notebook](https://github.com/webpolis/musai/blob/main/notebooks/vae.ipynb).
+A sample training script is available at [this notebook](https://github.com/webpolis/musai/blob/main/notebooks/vae.ipynb) or you can follow the instructions [here](https://github.com/webpolis/musai#optional-embeddings).
